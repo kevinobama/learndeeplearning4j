@@ -1,4 +1,4 @@
-As an AI teacher, great observation! The model is not performing well because of several issues. Let me explain why and fix it:
+The model is not performing well because of several issues. Let me explain why and fix it:
 
 ## **Root Causes of Poor Performance:**
 
